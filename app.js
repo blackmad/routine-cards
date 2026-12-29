@@ -120,7 +120,7 @@
     {
       id: 'cutpaper',
       title: 'Cut-paper',
-      desc: 'Warm textured collage art from The Montessori Toddler (Hiyoko Imai), plus 32 matching cut-paper extras.',
+      desc: 'Warm textured collage art from The Montessori Toddler (Hiyoko Imai), plus 31 matching cut-paper extras.',
       samples: ['cp-wake-up', 'cp-let-out-cat', 'cp-story-time'],
       starterIds: [
         'cp-wake-up', 'cp-make-bed', 'cp-change-diaper', 'cp-wash-hands',
