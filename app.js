@@ -94,6 +94,9 @@
     if ((card.en || '').toLowerCase().includes('brush teeth') && totalCopies === 2) {
       return copyIndex === 0 ? 'morning' : 'night';
     }
+    if ((card.en || '').toLowerCase().includes('wash face') && totalCopies === 2) {
+      return copyIndex === 0 ? 'morning' : 'night';
+    }
     if ((card.en || '').toLowerCase().includes('use toilet') && totalCopies === 2) {
       return copyIndex === 0 ? 'morning' : 'daytime';
     }
@@ -108,11 +111,11 @@
       samples: ['ill-wake-up', 'ill-let-out-cat', 'ill-story-time'],
       starterIds: [
         'ill-wake-up', 'ill-make-bed', 'ill-use-toilet', 'ill-wash-hands',
-        'ill-brush-teeth', 'ill-get-dressed', 'ill-eat-breakfast', 'ill-take-vitamin-d',
-        'ill-put-on-shoes', 'ill-put-on-jacket', 'ill-go-to-daycare', 'ill-clean-up',
-        'ill-let-out-cat', 'ill-take-a-bath', 'ill-story-time', 'ill-go-to-bed',
+        'ill-wash-face', 'ill-brush-teeth', 'ill-get-dressed', 'ill-eat-breakfast',
+        'ill-take-vitamin-d', 'ill-put-on-shoes', 'ill-put-on-jacket', 'ill-go-to-daycare',
+        'ill-clean-up', 'ill-let-out-cat', 'ill-take-a-bath', 'ill-story-time', 'ill-go-to-bed',
       ],
-      defaultQty: { 'ill-brush-teeth': 2 },
+      defaultQty: { 'ill-brush-teeth': 2, 'ill-wash-face': 2 },
     },
     {
       id: 'cutpaper',
@@ -121,11 +124,11 @@
       samples: ['cp-wake-up', 'cp-let-out-cat', 'cp-story-time'],
       starterIds: [
         'cp-wake-up', 'cp-make-bed', 'cp-change-diaper', 'cp-wash-hands',
-        'cp-brush-teeth', 'cp-get-dressed', 'cp-eat-breakfast', 'cp-take-vitamin-d',
-        'cp-put-on-shoes', 'cp-put-on-jacket', 'cp-go-to-daycare', 'cp-clean-up',
-        'cp-let-out-cat', 'cp-bath', 'cp-pajamas-on', 'cp-lights-out',
+        'cp-wash-face', 'cp-brush-teeth', 'cp-get-dressed', 'cp-eat-breakfast',
+        'cp-take-vitamin-d', 'cp-put-on-shoes', 'cp-put-on-jacket', 'cp-go-to-daycare',
+        'cp-clean-up', 'cp-let-out-cat', 'cp-bath', 'cp-pajamas-on', 'cp-lights-out',
       ],
-      defaultQty: { 'cp-brush-teeth': 2 },
+      defaultQty: { 'cp-brush-teeth': 2, 'cp-wash-face': 2 },
     },
     {
       id: 'photo',
@@ -559,6 +562,8 @@
       const qty = getQty(card.id);
       const tod = getCardTod(card);
       const isBrushPair = (card.en || '').toLowerCase().includes('brush teeth') && qty === 2 && !state.todOverrideById[card.id];
+      const isWashFacePair = (card.en || '').toLowerCase().includes('wash face') && qty === 2 && !state.todOverrideById[card.id];
+      const isAmPmPair = isBrushPair || isWashFacePair;
 
       const item = document.createElement('div');
       item.className = `picker-card ${isSelected ? 'is-selected' : ''}`;
@@ -655,7 +660,7 @@
         if (state.includeBacks) {
           const pill = document.createElement('button');
           pill.type = 'button';
-          if (isBrushPair) {
+          if (isAmPmPair) {
             pill.className = 'tod-pill is-morning';
             pill.textContent = 'AM + PM';
           } else {
