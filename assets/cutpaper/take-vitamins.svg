@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Cut-paper vitamin jar -->
+    <polygon points="82,42 150,40 148,62 84,64" fill="#E6BE68"/>
+    <polygon points="74,62 158,60 156,160 76,162" fill="#5D8DA8"/>
+    <polygon points="80,88 152,86 152,136 80,138" fill="#F2EBD9"/>
+    <polygon points="116,96 121,106 132,107 124,115 126,126 116,120 106,126 108,115 100,107 111,106" fill="#E6BE68"/>
+    <!-- Little colorful vitamin dots beside jar -->
+    <circle cx="188" cy="144" r="11" fill="#DC9E8E"/>
+    <circle cx="212" cy="150" r="10" fill="#E6BE68"/>
+    <circle cx="198" cy="122" r="9" fill="#8FA889"/>
+  </g>
+</svg>

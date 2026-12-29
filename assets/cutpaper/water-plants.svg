@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Terracotta cut-paper pot -->
+    <polygon points="154,116 214,114 206,166 162,168" fill="#C98C62"/>
+    <polygon points="148,104 220,102 218,118 150,120" fill="#D59A70"/>
+    <!-- Sage leaves -->
+    <path d="M184 104 Q166 74 182 54 Q202 74 184 104 Z" fill="#8FA889"/>
+    <path d="M178 106 Q146 92 148 70 Q176 76 178 106 Z" fill="#7B9A77"/>
+    <path d="M190 106 Q220 92 222 70 Q196 76 190 106 Z" fill="#A0B898"/>
+    <!-- Dusty blue watering can -->
+    <g transform="translate(36, 48) rotate(18 55 42)">
+      <path d="M10 26 C-12 28 -12 66 14 68" fill="none" stroke="#4D7C97" stroke-width="8" stroke-linecap="round"/>
+      <polygon points="64,46 106,18 112,28 68,60" fill="#5D8DA8"/>
+      <polygon points="14,18 68,16 66,68 12,70" fill="#5D8DA8"/>
+    </g>
+    <!-- Water drops -->
+    <path d="M142 96 C142 96 137 104 137 109 A5 5 0 0 0 147 109 C147 104 142 96 142 96 Z" fill="#6FA0BA"/>
+    <path d="M158 108 C158 108 154 115 154 119 A4 4 0 0 0 162 119 C162 115 158 108 158 108 Z" fill="#6FA0BA"/>
+  </g>
+</svg>

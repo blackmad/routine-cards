@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="560" height="560">
+  <rect width="280" height="280" fill="#FFFFFF"/>
+  <!-- Soft night circle backdrop behind switch -->
+  <circle cx="140" cy="138" r="96" fill="#233658"/>
+  <!-- Crescent moon & gentle stars -->
+  <path d="M98 70 A22 22 0 1 0 120 98 A17 17 0 1 1 98 70 Z" fill="#F6C85F"/>
+  <circle cx="186" cy="76" r="4" fill="#F6C85F"/>
+  <circle cx="204" cy="108" r="3" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="76" cy="132" r="3" fill="#F6C85F"/>
+  <circle cx="196" cy="186" r="3.5" fill="#F6C85F"/>
+  <circle cx="88" cy="190" r="2.8" fill="#FFFFFF" opacity="0.8"/>
+  <!-- Cute rounded wall light switch toggled OFF -->
+  <rect x="108" y="106" width="64" height="90" rx="14" fill="#F7F4EE"/>
+  <rect x="128" y="124" width="24" height="54" rx="5" fill="#DCE3E6"/>
+  <!-- Bottom half pressed in (OFF) -->
+  <rect x="130" y="150" width="20" height="26" rx="4" fill="#9AA7AB"/>
+  <!-- Tiny screws -->
+  <circle cx="140" cy="116" r="2.2" fill="#B5BFC2"/>
+  <circle cx="140" cy="186" r="2.2" fill="#B5BFC2"/>
+</svg>

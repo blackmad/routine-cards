@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Soft dark slate-blue night circle -->
+    <circle cx="135" cy="100" r="72" fill="#4B5D73"/>
+    <!-- Mustard crescent moon & stars -->
+    <path d="M98 54 A15 15 0 1 0 112 73 A11 11 0 1 1 98 54 Z" fill="#E6BE68"/>
+    <polygon points="172,50 175,58 184,59 177,65 179,73 172,68 165,73 167,65 160,59 169,58" fill="#E6BE68"/>
+    <!-- Cut-paper light switch toggled off -->
+    <polygon points="114,82 158,80 156,144 112,146" fill="#F2EBD9"/>
+    <polygon points="127,94 144,93 143,132 126,133" fill="#C4C5C1"/>
+    <polygon points="127,114 143,113 143,132 126,133" fill="#9A9C98"/>
+  </g>
+</svg>

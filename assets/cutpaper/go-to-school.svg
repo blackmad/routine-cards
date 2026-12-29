@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Ground strip -->
+    <polygon points="28,160 242,158 240,169 30,170" fill="#A9BFA3"/>
+    <!-- Classic schoolhouse wings -->
+    <polygon points="44,104 226,102 224,160 46,162" fill="#E9DEC4"/>
+    <polygon points="40,104 230,102 224,86 46,88" fill="#C97462"/>
+    <!-- Central gable tower -->
+    <polygon points="94,76 176,74 176,160 94,162" fill="#F2EBD9"/>
+    <polygon points="84,80 135,34 186,78" fill="#B66250"/>
+    <!-- Little clock face -->
+    <circle cx="135" cy="70" r="13" fill="#FAF7F0"/>
+    <line x1="135" y1="70" x2="135" y2="62" stroke="#4D7C97" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="135" y1="70" x2="142" y2="73" stroke="#4D7C97" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Door & windows -->
+    <polygon points="118,118 152,117 152,160 118,161" fill="#5D8DA8"/>
+    <polygon points="58,118 82,117 82,140 58,141" fill="#DCE9EE"/>
+    <polygon points="188,117 212,116 212,139 188,140" fill="#DCE9EE"/>
+  </g>
+</svg>

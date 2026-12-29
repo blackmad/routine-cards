@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Stacking rainbow rings on left -->
+    <rect x="64" y="34" width="10" height="98" rx="4" fill="#C49A70"/>
+    <rect x="34" y="124" width="70" height="16" rx="7" fill="#C97462"/>
+    <rect x="40" y="106" width="58" height="16" rx="7" fill="#E6BE68"/>
+    <rect x="46" y="88" width="46" height="16" rx="7" fill="#8FA889"/>
+    <rect x="52" y="70" width="34" height="16" rx="7" fill="#5D8DA8"/>
+    <circle cx="69" cy="56" r="10" fill="#DC9E8E"/>
+    <!-- Wooden shape sorter tray on right -->
+    <polygon points="128,44 226,42 224,142 126,144" fill="#D5B895"/>
+    <circle cx="156" cy="74" r="14" fill="#5D8DA8"/>
+    <polygon points="196,60 212,86 180,86" fill="#C97462"/>
+    <polygon points="142,102 170,102 170,128 142,128" fill="#E6BE68"/>
+    <circle cx="196" cy="115" r="13" fill="#8FA889"/>
+  </g>
+</svg>

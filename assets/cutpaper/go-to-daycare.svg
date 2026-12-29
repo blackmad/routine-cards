@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Soft ground strip -->
+    <polygon points="34,160 236,158 234,169 36,170" fill="#A9BFA3"/>
+    <!-- Cut-paper sun -->
+    <circle cx="208" cy="48" r="18" fill="#E6BE68"/>
+    <!-- Cozy daycare house -->
+    <polygon points="74,88 196,86 194,160 76,162" fill="#E9DEC4"/>
+    <!-- Warm terracotta roof -->
+    <polygon points="56,92 135,28 214,90" fill="#C98C62"/>
+    <!-- Little bunting triangles -->
+    <polygon points="94,90 106,90 100,101" fill="#E6BE68"/>
+    <polygon points="116,90 128,90 122,102" fill="#5D8DA8"/>
+    <polygon points="138,90 150,90 144,102" fill="#DC9E8E"/>
+    <polygon points="160,90 172,90 166,101" fill="#8FA889"/>
+    <!-- Dusty blue door -->
+    <polygon points="120,116 150,115 150,160 120,161" fill="#5D8DA8"/>
+    <circle cx="143" cy="140" r="2.6" fill="#E6BE68"/>
+    <!-- Windows -->
+    <polygon points="88,114 110,113 110,135 88,136" fill="#DCE9EE"/>
+    <polygon points="160,113 182,112 182,134 160,135" fill="#DCE9EE"/>
+    <!-- Simple sage tree beside house -->
+    <polygon points="48,134 55,134 54,160 47,160" fill="#9A7656"/>
+    <path d="M36 134 Q34 112 51 108 Q68 112 66 134 Z" fill="#8FA889"/>
+  </g>
+</svg>

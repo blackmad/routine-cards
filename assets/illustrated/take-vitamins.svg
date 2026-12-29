@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="560" height="560">
+  <rect width="280" height="280" fill="#FFFFFF"/>
+  <ellipse cx="140" cy="234" rx="84" ry="11" fill="#EAE4D8"/>
+  <!-- Cheerful vitamin jar -->
+  <g transform="translate(66, 62)">
+    <!-- Cap -->
+    <rect x="20" y="0" width="84" height="26" rx="8" fill="#F2B84B"/>
+    <g stroke="#D99B2E" stroke-width="3" stroke-linecap="round">
+      <line x1="34" y1="6" x2="34" y2="20"/>
+      <line x1="48" y1="6" x2="48" y2="20"/>
+      <line x1="62" y1="6" x2="62" y2="20"/>
+      <line x1="76" y1="6" x2="76" y2="20"/>
+      <line x1="90" y1="6" x2="90" y2="20"/>
+    </g>
+    <!-- Jar body -->
+    <rect x="8" y="24" width="108" height="142" rx="22" fill="#2A9D9E"/>
+    <rect x="18" y="38" width="10" height="114" rx="5" fill="#5EC0BF" opacity="0.55"/>
+    <!-- Cream label -->
+    <rect x="14" y="64" width="96" height="66" rx="10" fill="#FFFDF7"/>
+    <!-- Cheerful star on label -->
+    <polygon points="62,76 68,89 82,90 71,99 74,113 62,106 50,113 53,99 42,90 56,89" fill="#F6C85F"/>
+  </g>
+  <!-- Cute little colorful gummy vitamins on right -->
+  <circle cx="206" cy="212" r="14" fill="#F29CB8"/>
+  <circle cx="202" cy="207" r="4" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="228" cy="222" r="13" fill="#F6C85F"/>
+  <circle cx="224" cy="217" r="3.5" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="192" cy="226" r="12" fill="#77B36A"/>
+  <circle cx="188" cy="221" r="3.5" fill="#FFFFFF" opacity="0.65"/>
+</svg>

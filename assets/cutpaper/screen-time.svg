@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Tablet on left -->
+    <polygon points="44,44 106,42 104,132 42,134" fill="#4B5D73"/>
+    <polygon points="50,52 100,50 98,118 48,120" fill="#A6D4E6"/>
+    <circle cx="74" cy="126" r="3" fill="#E9DEC4"/>
+    <!-- TV screen on right -->
+    <polygon points="122,74 226,72 224,140 120,142" fill="#4B5D73"/>
+    <polygon points="128,80 220,78 218,132 126,134" fill="#DCE9EE"/>
+    <!-- Little stand -->
+    <polygon points="164,140 182,140 184,154 162,154" fill="#4B5D73"/>
+    <polygon points="146,154 200,152 200,160 146,162" fill="#4B5D73"/>
+  </g>
+</svg>

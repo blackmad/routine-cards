@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Hanger -->
+    <path d="M126 30 Q135 16 144 30 Q144 38 135 42" fill="none" stroke="#4D7C97" stroke-width="4" stroke-linecap="round"/>
+    <polygon points="104,58 135,40 166,58 164,63 135,46 106,63" fill="#4D7C97"/>
+    <!-- Warm ochre jacket -->
+    <polygon points="94,58 176,56 178,162 92,164" fill="#E6BE68"/>
+    <!-- Left sleeve -->
+    <polygon points="94,58 64,132 82,138 102,88" fill="#D9AE52"/>
+    <!-- Right sleeve -->
+    <polygon points="176,56 206,130 188,136 168,86" fill="#D9AE52"/>
+    <!-- Center button placket & dusty blue buttons -->
+    <line x1="135" y1="62" x2="135" y2="160" stroke="#C9986A" stroke-width="2.5"/>
+    <circle cx="135" cy="78" r="4" fill="#4D7C97"/>
+    <circle cx="135" cy="98" r="4" fill="#4D7C97"/>
+    <circle cx="135" cy="118" r="4" fill="#4D7C97"/>
+    <circle cx="135" cy="138" r="4" fill="#4D7C97"/>
+  </g>
+</svg>

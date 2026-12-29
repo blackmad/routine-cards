@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Open doorway -->
+    <polygon points="92,22 188,20 188,166 92,168" fill="#E9EFF1"/>
+    <path d="M92 128 Q140 112 188 126 L188 166 L92 168 Z" fill="#B6C6AE"/>
+    <!-- Woven doormat -->
+    <polygon points="94,158 186,156 196,174 84,176" fill="#D5B895"/>
+    <!-- Angled wooden door on right -->
+    <polygon points="188,22 160,34 160,156 188,168" fill="#C9986A"/>
+    <!-- Frame -->
+    <polygon points="80,18 92,18 92,172 80,172" fill="#5D8DA8"/>
+    <polygon points="188,18 200,18 200,172 188,172" fill="#5D8DA8"/>
+    <polygon points="78,14 202,12 202,24 78,26" fill="#4D7C97"/>
+    <!-- Cut-paper cat walking IN -->
+    <g transform="translate(96, 114)">
+      <path d="M58 26 C70 22 74 6 64 2" fill="none" stroke="#C98C62" stroke-width="8" stroke-linecap="round"/>
+      <ellipse cx="38" cy="30" rx="22" ry="12" fill="#C98C62"/>
+      <polygon points="46,38 54,38 55,54 47,54" fill="#B67A50"/>
+      <polygon points="22,38 30,38 28,54 20,54" fill="#C98C62"/>
+      <circle cx="18" cy="20" r="13" fill="#C98C62"/>
+      <polygon points="27,12 25,1 17,9" fill="#C98C62"/>
+      <polygon points="17,9 9,1 7,12" fill="#C98C62"/>
+      <circle cx="14" cy="19" r="1.8" fill="#3B3A38"/>
+    </g>
+    <!-- Little paper arrow pointing IN -->
+    <polygon points="70,104 48,104 48,96 32,109 48,122 48,114 70,114" fill="#5D8DA8"/>
+    <!-- Small paper heart -->
+    <path d="M138 78 c-4-6 -12-2 -9 5 c2 4 9 8 9 8 s7-4 9-8 c3-7 -5-11 -9-5z" fill="#DC9E8E"/>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Back handle -->
+    <path d="M98 78 Q135 28 172 78" fill="none" stroke="#4D7C97" stroke-width="7" stroke-linecap="round"/>
+    <!-- Folded cream diaper peeking out left -->
+    <polygon points="74,48 118,40 124,78 78,86" fill="#F2EBD9"/>
+    <polygon points="76,56 88,54 89,61 77,63" fill="#8FA889"/>
+    <!-- Blush wipes pack center -->
+    <polygon points="118,36 158,38 156,82 116,80" fill="#DC9E8E"/>
+    <ellipse cx="137" cy="52" rx="10" ry="6" fill="#FBF7EF"/>
+    <path d="M137 60 C137 60 133 66 133 69 A4 4 0 0 0 141 69 C141 66 137 60 137 60 Z" fill="#6FA0BA"/>
+    <!-- Small ochre bottle right -->
+    <polygon points="164,46 188,50 184,84 160,80" fill="#E6BE68"/>
+    <polygon points="169,36 185,39 183,49 167,46" fill="#C98C62"/>
+    <!-- Main dusty blue diaper bag -->
+    <polygon points="58,76 212,74 202,164 68,166" fill="#5D8DA8"/>
+    <!-- Front ochre pocket -->
+    <polygon points="84,108 186,106 184,150 86,152" fill="#E6BE68"/>
+    <polygon points="94,116 176,115 176,119 94,120" fill="#9A7656" opacity="0.6"/>
+    <!-- Front strap arch -->
+    <path d="M104 82 Q135 50 166 82" fill="none" stroke="#6FA0BA" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Pom-pom -->
+    <circle cx="135" cy="40" r="18" fill="#E9DEC4"/>
+    <!-- Knit beanie dome -->
+    <path d="M74 134 C74 78 100 54 135 54 C170 54 196 78 196 134 Z" fill="#E6BE68"/>
+    <!-- Folded cuff -->
+    <polygon points="66,126 204,124 202,160 68,162" fill="#5D8DA8"/>
+    <!-- Subtle texture stripes -->
+    <line x1="94" y1="132" x2="94" y2="156" stroke="#4D7C97" stroke-width="3"/>
+    <line x1="120" y1="132" x2="120" y2="156" stroke="#4D7C97" stroke-width="3"/>
+    <line x1="150" y1="132" x2="150" y2="156" stroke="#4D7C97" stroke-width="3"/>
+    <line x1="176" y1="132" x2="176" y2="156" stroke="#4D7C97" stroke-width="3"/>
+  </g>
+</svg>

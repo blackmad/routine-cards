@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="560" height="560">
+  <rect width="280" height="280" fill="#FFFFFF"/>
+  <ellipse cx="140" cy="228" rx="92" ry="12" fill="#EAE4D8"/>
+  <!-- Cute fluffy pom-pom -->
+  <circle cx="140" cy="58" r="24" fill="#F6C85F"/>
+  <circle cx="128" cy="50" r="9" fill="#FCE59B" opacity="0.7"/>
+  <!-- Main knit beanie dome -->
+  <path d="M62 178 C62 104 96 72 140 72 C184 72 218 104 218 178 Z" fill="#2A9D9E"/>
+  <!-- Subtle knit rib lines -->
+  <path d="M104 88 C96 118 92 148 92 176" stroke="#23898A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M140 74 L140 176" stroke="#23898A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M176 88 C184 118 188 148 188 176" stroke="#23898A" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- Warm yellow cuff stripe -->
+  <rect x="52" y="172" width="176" height="46" rx="18" fill="#F2B84B"/>
+  <!-- Cuff rib marks -->
+  <g stroke="#D99B2E" stroke-width="4" stroke-linecap="round">
+    <line x1="78" y1="180" x2="78" y2="210"/>
+    <line x1="102" y1="180" x2="102" y2="210"/>
+    <line x1="126" y1="180" x2="126" y2="210"/>
+    <line x1="154" y1="180" x2="154" y2="210"/>
+    <line x1="178" y1="180" x2="178" y2="210"/>
+    <line x1="202" y1="180" x2="202" y2="210"/>
+  </g>
+</svg>

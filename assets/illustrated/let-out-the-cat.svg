@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="560" height="560">
+  <rect width="280" height="280" fill="#FFFFFF"/>
+  <!-- Soft grass & sky seen through open doorway -->
+  <rect x="78" y="34" width="124" height="196" rx="4" fill="#CBEAF7"/>
+  <circle cx="164" cy="78" r="20" fill="#F6C85F"/>
+  <!-- Soft cloud -->
+  <path d="M98 78c0-7 6-12 13-12 3-7 10-11 17-10 7 1 12 6 13 13 6 1 10 6 10 12 0 7-6 12-13 12H109c-6 0-11-5-11-12z" fill="#FFFFFF" opacity="0.9"/>
+  <!-- Sunny garden hills -->
+  <path d="M78 168 Q125 142 202 162 L202 230 L78 230 Z" fill="#88C46D"/>
+  <path d="M78 190 Q140 175 202 192 L202 230 L78 230 Z" fill="#6FAD58"/>
+  <!-- Little flowers in yard -->
+  <circle cx="174" cy="182" r="4" fill="#F6C85F"/>
+  <circle cx="186" cy="196" r="3.5" fill="#F29CB8"/>
+  <!-- Stepping stone path -->
+  <ellipse cx="145" cy="212" rx="22" ry="7" fill="#E3D9C6"/>
+  <!-- Open wooden door angled inward on left -->
+  <polygon points="78,34 114,48 114,218 78,230" fill="#C9986A"/>
+  <polygon points="84,48 108,57 108,124 84,119" fill="#B58355"/>
+  <polygon points="84,132 108,136 108,208 84,214" fill="#B58355"/>
+  <circle cx="105" cy="133" r="4" fill="#F2C14E"/>
+  <!-- Door frame -->
+  <rect x="66" y="24" width="14" height="212" rx="3" fill="#2A9D9E"/>
+  <rect x="200" y="24" width="14" height="212" rx="3" fill="#2A9D9E"/>
+  <rect x="62" y="22" width="156" height="16" rx="4" fill="#23898A"/>
+  <!-- Threshold / floor -->
+  <rect x="46" y="228" width="188" height="12" rx="5" fill="#D5C0A5"/>
+  <!-- Cute orange tabby cat walking OUT toward the right -->
+  <g transform="translate(106, 152)">
+    <!-- Tail curled happily up -->
+    <path d="M16 40 C2 36 -4 20 4 10 C8 5 14 7 12 13 C8 22 14 30 22 33" fill="none" stroke="#E68A55" stroke-width="9" stroke-linecap="round"/>
+    <path d="M7 18 L11 21 M11 26 L16 28" stroke="#C66335" stroke-width="2.5" stroke-linecap="round"/>
+    <!-- Back legs -->
+    <rect x="18" y="54" width="10" height="22" rx="5" fill="#D67844"/>
+    <rect x="30" y="56" width="10" height="22" rx="5" fill="#E68A55"/>
+    <!-- Body -->
+    <ellipse cx="38" cy="46" rx="26" ry="15" fill="#E68A55"/>
+    <!-- Tabby stripes on back -->
+    <path d="M27 33 Q30 40 28 44 M38 31 Q41 38 39 43 M49 33 Q52 40 50 44" stroke="#C66335" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <!-- Front legs (stepping forward) -->
+    <rect x="46" y="56" width="9" height="22" rx="4.5" fill="#D67844"/>
+    <rect x="57" y="53" width="9" height="22" rx="4.5" fill="#E68A55" transform="rotate(-14 61 60)"/>
+    <!-- Head -->
+    <circle cx="64" cy="34" r="16" fill="#E68A55"/>
+    <!-- Ears -->
+    <polygon points="52,24 54,10 64,19" fill="#E68A55"/>
+    <polygon points="55,22 56,14 61,19" fill="#F4B6A4"/>
+    <polygon points="65,20 74,10 77,24" fill="#E68A55"/>
+    <polygon points="68,20 73,14 75,22" fill="#F4B6A4"/>
+    <!-- Face -->
+    <circle cx="69" cy="33" r="2.2" fill="#3B3A38"/>
+    <circle cx="70" cy="32.2" r="0.7" fill="#FFFFFF"/>
+    <polygon points="71,36 75,38 71,40" fill="#D66363"/>
+    <path d="M70 42 Q72 44 74 41" fill="none" stroke="#3B3A38" stroke-width="1.5" stroke-linecap="round"/>
+    <!-- Whiskers -->
+    <path d="M74 37 L83 35 M74 39 L83 40" stroke="#7A5A48" stroke-width="1.4" stroke-linecap="round"/>
+  </g>
+  <!-- Soft teal directional arrow showing going OUT -->
+  <path d="M224 148 L248 148 M240 139 L249 148 L240 157" fill="none" stroke="#2A9D9E" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Soft stacked wooden rainbow blocks -->
+    <!-- Arch base -->
+    <path d="M104 156 L104 120 L166 120 L166 156 L148 156 L148 136 Q135 126 122 136 L122 156 Z" fill="#8FA889"/>
+    <!-- Middle blocks -->
+    <polygon points="108,96 162,94 162,120 108,122" fill="#C97462"/>
+    <polygon points="118,68 152,66 152,96 118,98" fill="#5D8DA8"/>
+    <!-- Triangle roof block -->
+    <polygon points="114,68 135,34 156,66" fill="#E6BE68"/>
+    <!-- Loose small blocks -->
+    <polygon points="48,142 84,138 86,158 50,162" fill="#DC9E8E"/>
+    <polygon points="184,136 218,134 220,160 186,162" fill="#5D8DA8"/>
+  </g>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Cut-paper blocks peeking out of basket -->
+    <polygon points="86,88 118,46 142,88" fill="#E6BE68"/>
+    <polygon points="122,94 128,38 164,42 158,96" fill="#5D8DA8"/>
+    <polygon points="150,92 168,58 192,70 176,98" fill="#DC9E8E"/>
+    <polygon points="74,94 78,66 106,68 104,96" fill="#8FA889"/>
+    <!-- Woven terracotta/brown basket -->
+    <polygon points="62,92 208,90 192,166 78,168" fill="#C49A70"/>
+    <polygon points="56,88 214,86 212,102 58,104" fill="#B58A60"/>
+    <!-- Simple paper strip weave lines -->
+    <polygon points="68,120 202,118 200,126 70,128" fill="#A97F56" opacity="0.55"/>
+    <polygon points="74,144 196,142 194,150 76,152" fill="#A97F56" opacity="0.55"/>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Soft faucet on left -->
+    <polygon points="36,42 50,42 50,74 36,74" fill="#4D7C97"/>
+    <path d="M46 48 L96 48 Q112 48 112 66 L112 76 L96 76 L96 66 Q96 62 90 62 L46 62 Z" fill="#5D8DA8"/>
+    <polygon points="56,30 84,30 84,38 56,38" fill="#6FA0BA"/>
+    <polygon points="67,36 73,36 73,50 67,50" fill="#6FA0BA"/>
+    <!-- Gentle water stream -->
+    <polygon points="99,76 109,76 112,134 96,134" fill="#A6D4E6"/>
+    <!-- Soft sink basin -->
+    <path d="M36 132 Q38 170 104 170 Q170 170 172 132 Z" fill="#DCE9EE"/>
+    <ellipse cx="104" cy="132" rx="68" ry="12" fill="#EBF4F7"/>
+    <!-- Paper soap bubbles -->
+    <circle cx="96" cy="116" r="11" fill="#F6FAFC"/>
+    <circle cx="114" cy="112" r="12" fill="#F6FAFC"/>
+    <circle cx="106" cy="126" r="10" fill="#EBF4F7"/>
+    <circle cx="84" cy="126" r="8" fill="#F6FAFC"/>
+    <circle cx="126" cy="124" r="9" fill="#EBF4F7"/>
+    <circle cx="122" cy="94" r="6" fill="#EBF4F7"/>
+    <!-- Cute blush pump soap bottle on right -->
+    <g transform="translate(182, 74)">
+      <polygon points="22,0 32,0 32,16 22,16" fill="#B6BCBA"/>
+      <polygon points="10,2 38,0 38,7 10,8" fill="#9A9C98"/>
+      <rect x="4" y="16" width="44" height="68" rx="12" fill="#DC9E8E"/>
+      <polygon points="11,36 41,35 40,60 12,61" fill="#FAF7F0"/>
+      <path d="M26 42 C26 42 22 48 22 51 A4 4 0 0 0 30 51 C30 48 26 42 26 42 Z" fill="#6FA0BA"/>
+    </g>
+  </g>
+</svg>

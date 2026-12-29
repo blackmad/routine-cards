@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="560" height="560">
+  <rect width="280" height="280" fill="#FFFFFF"/>
+  <g transform="translate(8, 0)">
+  <!-- Soft shadow -->
+  <ellipse cx="122" cy="236" rx="52" ry="10" fill="#EAE4D8"/>
+  <!-- Warm amber Vitamin D dropper bottle -->
+  <g transform="translate(76, 86)">
+    <!-- Bottle neck -->
+    <rect x="28" y="0" width="36" height="24" rx="4" fill="#9E5A28"/>
+    <!-- Black/charcoal screw collar -->
+    <rect x="22" y="10" width="48" height="18" rx="5" fill="#465359"/>
+    <!-- Bottle body -->
+    <rect x="4" y="28" width="84" height="122" rx="18" fill="#D9822B"/>
+    <!-- Amber glass shine -->
+    <rect x="14" y="40" width="8" height="96" rx="4" fill="#F2B84B" opacity="0.5"/>
+    <!-- Crisp cream label -->
+    <rect x="10" y="54" width="72" height="72" rx="8" fill="#FFFDF7"/>
+    <!-- Cute golden sun + "D" badge on label -->
+    <circle cx="46" cy="84" r="18" fill="#F6C85F"/>
+    <text x="46" y="92" text-anchor="middle" font-family="Nunito, Arial, sans-serif" font-weight="800" font-size="24" fill="#7D4A00">D</text>
+    <rect x="24" y="110" width="44" height="6" rx="3" fill="#EAE4D8"/>
+  </g>
+  <!-- Cute little glass dropper tilted on the right -->
+  <g transform="translate(174, 48) rotate(24 22 68)">
+    <!-- Soft squeeze bulb -->
+    <path d="M10 18 C10 2 34 2 34 18 L34 42 L10 42 Z" fill="#2A9D9E"/>
+    <!-- Collar -->
+    <rect x="6" y="40" width="32" height="14" rx="5" fill="#1F7F80"/>
+    <!-- Glass tube -->
+    <path d="M15 54 L29 54 L25 128 L19 128 Z" fill="#E3F4FB" stroke="#B4DCEA" stroke-width="2.5"/>
+    <!-- Golden Vitamin D liquid inside tip -->
+    <path d="M17 94 L27 94 L25 126 L19 126 Z" fill="#F6C85F"/>
+  </g>
+  <!-- Single gleaming golden drop falling -->
+  <path d="M194 190 C194 190 182 206 182 214 A12 12 0 0 0 206 214 C206 206 194 190 194 190 Z" fill="#F6C85F"/>
+  <circle cx="190" cy="212" r="3" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+</svg>

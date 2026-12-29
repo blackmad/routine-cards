@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Knit hat top-right -->
+    <circle cx="188" cy="36" r="12" fill="#E9DEC4"/>
+    <path d="M150 90 C150 56 168 44 188 44 C208 44 226 56 226 90 Z" fill="#E6BE68"/>
+    <polygon points="146,86 230,84 228,104 148,106" fill="#5D8DA8"/>
+    <!-- Pair of dusty blue snow boots left -->
+    <polygon points="48,56 76,54 78,94 104,102 104,120 48,122" fill="#5D8DA8"/>
+    <polygon points="46,118 106,116 106,125 46,127" fill="#D5B895"/>
+    <polygon points="94,70 120,68 122,108 144,116 144,132 94,134" fill="#4D7C97"/>
+    <polygon points="92,130 146,128 146,137 92,139" fill="#D5B895"/>
+    <!-- Cozy blush mittens bottom-right -->
+    <path d="M164 128 C164 114 184 114 184 128 L184 156 L164 156 Z" fill="#DC9E8E"/>
+    <circle cx="160" cy="142" r="7" fill="#DC9E8E"/>
+    <path d="M198 128 C198 114 218 114 218 128 L218 156 L198 156 Z" fill="#C98C62"/>
+    <circle cx="222" cy="142" r="7" fill="#C98C62"/>
+  </g>
+</svg>

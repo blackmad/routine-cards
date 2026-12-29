@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 200" width="540" height="400">
+  <defs>
+    <filter id="paper" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" result="noise"/>
+      <feColorMatrix type="saturate" values="0" in="noise" result="gray"/>
+      <feComponentTransfer in="gray" result="soft"><feFuncA type="linear" slope="0.09"/></feComponentTransfer>
+      <feBlend in="SourceGraphic" in2="soft" mode="multiply" result="blended"/>
+      <feComposite in="blended" in2="SourceGraphic" operator="in"/>
+    </filter>
+  </defs>
+  <rect width="270" height="200" fill="#FFFFFF"/>
+  <g filter="url(#paper)">
+    <!-- Soft oval mirror -->
+    <ellipse cx="142" cy="64" rx="44" ry="34" fill="#5D8DA8"/>
+    <ellipse cx="142" cy="64" rx="37" ry="27" fill="#DCE9EE"/>
+    <path d="M120 50 L132 42" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+    <!-- Hanging washcloth towel on left -->
+    <polygon points="52,48 82,46 86,104 48,108" fill="#DC9E8E"/>
+    <!-- Sink basin -->
+    <path d="M72 132 Q74 172 142 172 Q210 172 212 132 Z" fill="#DCE9EE"/>
+    <ellipse cx="142" cy="132" rx="70" ry="13" fill="#EBF4F7"/>
+    <rect x="136" y="108" width="12" height="24" rx="5" fill="#5D8DA8"/>
+    <!-- Two soft water drops -->
+    <path d="M124 114 C124 114 119 121 119 125 A5 5 0 0 0 129 125 C129 121 124 114 124 114 Z" fill="#6FA0BA"/>
+    <path d="M160 116 C160 116 155 123 155 127 A5 5 0 0 0 165 127 C165 123 160 116 160 116 Z" fill="#6FA0BA"/>
+  </g>
+</svg>

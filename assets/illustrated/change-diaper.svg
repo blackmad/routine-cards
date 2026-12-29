@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="560" height="560">
+  <rect width="280" height="280" fill="#FFFFFF"/>
+  <!-- Soft floor shadow -->
+  <ellipse cx="140" cy="216" rx="82" ry="12" fill="#EAE4D8"/>
+  <!-- Crisp, centered clean diaper -->
+  <g transform="translate(46, 68) scale(1.2)">
+    <!-- Diaper main body -->
+    <path d="M16 14 L140 14 L152 46 L132 54 C124 88 106 106 78 106 C50 106 32 88 24 54 L4 46 Z" fill="#FFFFFF" stroke="#CFDCE0" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Top waistband ruffle -->
+    <rect x="14" y="10" width="128" height="16" rx="6" fill="#EBF5F8"/>
+    <!-- Cute teal Velcro side tabs -->
+    <rect x="2" y="28" width="24" height="14" rx="5" fill="#2A9D9E"/>
+    <rect x="130" y="28" width="24" height="14" rx="5" fill="#2A9D9E"/>
+    <!-- Subtle cheerful polka print on front -->
+    <circle cx="56" cy="54" r="5" fill="#F6C85F"/>
+    <circle cx="78" cy="46" r="5" fill="#5EC0BF"/>
+    <circle cx="100" cy="54" r="5" fill="#F29CB8"/>
+    <circle cx="78" cy="70" r="4.5" fill="#F6C85F"/>
+    <!-- Soft leg gathers -->
+    <path d="M28 54 Q40 84 62 96" fill="none" stroke="#DCE8EC" stroke-width="3" stroke-linecap="round"/>
+    <path d="M128 54 Q116 84 94 96" fill="none" stroke="#DCE8EC" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

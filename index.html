@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Trilingual Routine Cards — TR · NL · EN</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style id="dynamic-page-style"></style>
+</head>
+<body>
+  <!-- App UI (hidden when printing) -->
+  <header class="topbar no-print">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <div>
+          <h1>Routine Cards</h1>
+          <p class="subtitle">Turkish · Dutch · English printable Montessori cards</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button id="btn-change-pack" class="btn btn-ghost hidden" type="button">← Change style</button>
+        <button id="btn-add-custom" class="btn btn-ghost hidden" type="button">+ Custom card</button>
+        <button id="btn-toggle-preview" class="btn btn-secondary hidden" type="button">
+          Preview sheets
+        </button>
+        <button id="btn-print" class="btn btn-primary hidden" type="button">
+          Print / Save PDF (<span id="selected-count">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Step 1: Choose a visual pack style -->
+  <section id="pack-view" class="pack-view no-print">
+    <div class="pack-hero">
+      <p class="step-pill">Step 1 of 2</p>
+      <h2>Choose a card style</h2>
+      <p class="subtitle">Pick the visual style you want to print, then choose the routine cards inside it.</p>
+    </div>
+    <div id="pack-grid" class="pack-grid"></div>
+    <footer class="credits pack-credits">
+      Original card artwork from <em>The Montessori Room</em> (illustrated set),
+      <em>The Montessori Toddler / The Montessori Notebook</em> by Simone Davies with illustrations by Hiyoko Imai (cut-paper set),
+      and <em>Montessori Parenting / Childhood Potential / Guide &amp; Grow</em> (photo set),
+      reformatted for personal trilingual printing. Added vector cards created to match the illustrated and cut-paper styles.
+    </footer>
+  </section>
+
+  <!-- Step 2: Pick cards inside the chosen pack + print settings -->
+  <main id="app-layout" class="layout hidden no-print">
+    <!-- Left control panel -->
+    <aside class="sidebar">
+      <section class="panel-group">
+        <h2>Print size</h2>
+        <div class="field">
+          <label for="paper-size">Paper</label>
+          <select id="paper-size">
+            <option value="A4" selected>A4 (210 × 297 mm)</option>
+            <option value="Letter">US Letter (8.5 × 11 in)</option>
+            <option value="A5">A5 (148 × 210 mm)</option>
+            <option value="A3">A3 (297 × 420 mm)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="orientation">Orientation</label>
+          <select id="orientation">
+            <option value="landscape" selected>Landscape</option>
+            <option value="portrait">Portrait</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>Cards per page</label>
+          <div id="grid-picker" class="grid-picker" role="radiogroup" aria-label="Cards per page"></div>
+        </div>
+
+        <div class="field">
+          <label for="card-border">Border &amp; cut lines</label>
+          <select id="card-border">
+            <option value="crop" selected>Corner crop marks</option>
+            <option value="frame">Classic black frame</option>
+            <option value="dashed">Dashed cut lines</option>
+            <option value="minimal">Thin grey border</option>
+          </select>
+        </div>
+
+        <label class="check-row">
+          <input id="rounded-corners" type="checkbox" checked />
+          <span>Rounded corners</span>
+        </label>
+
+        <label class="check-row">
+          <input id="include-backs" type="checkbox" checked />
+          <span>Morning / Daytime / Night backs</span>
+        </label>
+
+        <div id="duplex-flip-wrap" class="field">
+          <label for="duplex-flip">Back page mirror</label>
+          <select id="duplex-flip">
+            <option value="cols" selected>Mirror left ↔ right</option>
+            <option value="rows">Mirror top ↕ bottom</option>
+            <option value="none">No mirror</option>
+          </select>
+          <p id="duplex-hint" class="dim-note duplex-hint"></p>
+        </div>
+
+        <div class="field range-field">
+          <label for="art-scale">
+            Illustration height
+            <span id="art-scale-val">62%</span>
+          </label>
+          <input id="art-scale" type="range" min="44" max="76" step="2" value="62" />
+        </div>
+      </section>
+
+      <section class="panel-group">
+        <h2>Languages</h2>
+        <div class="lang-checks">
+          <label class="check-row"><input id="lang-tr" type="checkbox" checked /> <span>Türkçe (TR)</span></label>
+          <label class="check-row"><input id="lang-nl" type="checkbox" checked /> <span>Nederlands (NL)</span></label>
+          <label class="check-row"><input id="lang-en" type="checkbox" checked /> <span>English (EN)</span></label>
+        </div>
+        <div class="field">
+          <label for="lang-order">Order</label>
+          <select id="lang-order">
+            <option value="en,tr,nl" selected>EN · TR · NL</option>
+            <option value="tr,nl,en">TR · NL · EN</option>
+            <option value="nl,tr,en">NL · TR · EN</option>
+            <option value="en,nl,tr">EN · NL · TR</option>
+            <option value="tr,en,nl">TR · EN · NL</option>
+          </select>
+        </div>
+        <label class="check-row">
+          <input id="show-lang-tags" type="checkbox" />
+          <span>Show small TR/NL/EN tags</span>
+        </label>
+      </section>
+
+      <section class="panel-group">
+        <h2>Quick picks</h2>
+        <div class="quick-btns">
+          <button id="btn-select-starter" class="btn btn-sm btn-ghost" type="button">Daily starter</button>
+          <button id="btn-select-all-pack" class="btn btn-sm btn-ghost" type="button">Select all in pack</button>
+          <button id="btn-select-visible" class="btn btn-sm btn-ghost" type="button">Select visible</button>
+          <button id="btn-clear-selection" class="btn btn-sm btn-danger-ghost" type="button">Clear all</button>
+        </div>
+      </section>
+
+      <div class="sidebar-meta">
+        <p id="sheet-summary">0 cards · 0 pages on A4 landscape</p>
+        <p class="dim-note" id="card-size-estimate">Card size: —</p>
+      </div>
+    </aside>
+
+    <!-- Main gallery OR sheet preview -->
+    <section class="workspace">
+      <div id="picker-view">
+        <div class="active-pack-bar">
+          <div>
+            <p class="step-pill">Step 2 of 2</p>
+            <h2 id="active-pack-title">Illustrated</h2>
+            <p id="active-pack-desc" class="subtitle"></p>
+          </div>
+          <button id="btn-change-pack-inline" class="btn btn-sm btn-ghost" type="button">← Switch style</button>
+        </div>
+        <div class="toolbar">
+          <div class="tabs" role="tablist" aria-label="Card filter">
+            <button class="tab is-active" data-set="all" type="button">All in pack</button>
+            <button class="tab" data-set="new" type="button">New extras</button>
+            <button class="tab" data-set="selected" type="button">Selected</button>
+          </div>
+          <input id="search-input" class="search" type="search" placeholder="Search TR / NL / EN…" />
+        </div>
+
+        <div id="category-chips" class="chips"></div>
+        <div id="card-grid" class="card-grid"></div>
+        <p id="empty-state" class="empty-state hidden">No cards match your filter.</p>
+      </div>
+
+      <div id="preview-view" class="hidden">
+        <div class="preview-header">
+          <div>
+            <h2>Print preview</h2>
+            <p id="preview-subtitle" class="subtitle"></p>
+          </div>
+          <button id="btn-back-to-picker" class="btn btn-ghost" type="button">← Back to card picker</button>
+        </div>
+        <div id="preview-sheets" class="preview-sheets"></div>
+      </div>
+
+      <footer class="credits">
+        Original card artwork from <em>The Montessori Room</em> (illustrated set),
+        <em>The Montessori Toddler / The Montessori Notebook</em> by Simone Davies with illustrations by Hiyoko Imai (cut-paper set),
+        and <em>Montessori Parenting / Childhood Potential / Guide &amp; Grow</em> (photo set),
+        reformatted for personal trilingual printing. Added vector cards created to match the illustrated and cut-paper styles.
+      </footer>
+    </section>
+  </main>
+
+  <!-- Print-only container populated dynamically before printing -->
+  <div id="print-root" class="print-only" aria-hidden="true"></div>
+
+  <!-- Add custom card modal -->
+  <div id="custom-modal" class="modal hidden no-print" role="dialog" aria-modal="true" aria-labelledby="custom-modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="custom-modal-title">Add custom routine card</h2>
+        <button class="icon-btn" type="button" data-close-modal aria-label="Close">×</button>
+      </div>
+      <form id="custom-card-form">
+        <div class="field">
+          <label for="custom-image">Photo or illustration</label>
+          <input id="custom-image" type="file" accept="image/*" required />
+          <div id="custom-image-preview" class="custom-img-preview hidden"></div>
+        </div>
+        <div class="field">
+          <label for="custom-tr">Turkish (TR)</label>
+          <input id="custom-tr" type="text" placeholder="e.g. Kediyi dışarı çıkar" required />
+        </div>
+        <div class="field">
+          <label for="custom-nl">Dutch (NL)</label>
+          <input id="custom-nl" type="text" placeholder="e.g. Kat naar buiten" required />
+        </div>
+        <div class="field">
+          <label for="custom-en">English (EN)</label>
+          <input id="custom-en" type="text" placeholder="e.g. Let out the cat" required />
+        </div>
+        <div class="modal-actions">
+          <button class="btn btn-ghost" type="button" data-close-modal>Cancel</button>
+          <button class="btn btn-primary" type="submit">Add &amp; select card</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="cards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
